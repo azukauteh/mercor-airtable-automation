@@ -1,4 +1,4 @@
-│   ├──
+
 ```markdown
 # Mercor Airtable Automation System
 
@@ -53,7 +53,7 @@ mercor-airtable-automation/
 
 All child tables link to `Applicants` via a linked `Applicant` field.
 
-## 📂 Scripts
+ 📂 Scripts
 
 | Script               | Purpose                                      |
 |----------------------|----------------------------------------------|
@@ -63,7 +63,7 @@ All child tables link to `Applicants` via a linked `Applicant` field.
 | `enrich_llm.py`      | Sends JSON to LLM and writes outputs         |
 | `pipeline.py`        | Orchestrates multi-step execution            |
 
-## ⚙️ Setup
+⚙️ Setup
 
 1. Clone the repo
 2. Create `.env` file:
@@ -77,7 +77,7 @@ All child tables link to `Applicants` via a linked `Applicant` field.
    pip install -r requirements.txt
    ```
 
-## 🚀 Usage
+ 🚀 Usage
 
 Run the full pipeline:
 
@@ -106,29 +106,29 @@ Validate linked records:
 python tests/validate_links.py
 ```
 
-## 🧱 Extending
+ 🧱 Extending
 
 - Add new rules in `shortlist.py`
 - Modify LLM prompt in `utils/prompts.py`
 - Add new child tables and update compression logic
 
-```
+
 
 🧰 Core Tools & Libraries
 
 ### 🔧 Tools and Libraries
 The Mercor Airtable Automation System relies on the following tools and libraries:
 
-| **Tool / Library**                | **Purpose**                                      | **Badge**                                                                 |
+| **Tool / Library**                | Purpose                                          | Badge                                                                |
 |-----------------------------------|--------------------------------------------------|---------------------------------------------------------------------------|
-| **Python 3.9+**                   | Main programming language                        | [![Python](https://img.shields.io/badge/Python-3.9+-3776AB?logo=python&logoColor=white)](https://www.python.org) |
-| **Airtable API**                  | Data backend for forms and records               | [![Airtable](https://img.shields.io/badge/Airtable-API-18BFFF?logo=airtable&logoColor=white)](https://airtable.com/developers) |
-| **OpenAI API**                    | LLM enrichment and scoring                       | [![OpenAI](https://img.shields.io/badge/OpenAI-API-412991?logo=openai&logoColor=white)](https://platform.openai.com/docs) |
-| **requests**                      | HTTP client for Airtable and OpenAI calls       | [![Requests](https://img.shields.io/badge/Requests-2.31+-green?logo=python&logoColor=white)](https://requests.readthedocs.io) |
-| **python-dotenv**                 | Loads secrets from `.env` securely               | [![python-dotenv](https://img.shields.io/badge/python--dotenv-0.21+-yellow?logo=python&logoColor=white)](https://github.com/theskumar/python-dotenv) |
-| **argparse**                      | CLI argument parsing for `pipeline.py`           | [![argparse](https://img.shields.io/badge/argparse-Python_StdLib-3776AB?logo=python&logoColor=white)](https://docs.python.org/3/library/argparse.html) |
-| **json**                          | Compression and serialization of records         | [![json](https://img.shields.io/badge/json-Python_StdLib-3776AB?logo=python&logoColor=white)](https://docs.python.org/3/library/json.html) |
-| **time / retry logic**            | Rate limiting and exponential backoff            | [![time/retry](https://img.shields.io/badge/time/retry-Python_StdLib-3776AB?logo=python&logoColor=white)](https://docs.python.org/3/library/time.html) |
+| Python 3.9+                       | Main programming language                        | [![Python](https://img.shields.io/badge/Python-3.9+-3776AB?logo=python&logoColor=white)](https://www.python.org) |
+| Airtable API                      | Data backend for forms and records               | [![Airtable](https://img.shields.io/badge/Airtable-API-18BFFF?logo=airtable&logoColor=white)](https://airtable.com/developers) |
+| OpenAI API                        | LLM enrichment and scoring                       | [![OpenAI](https://img.shields.io/badge/OpenAI-API-412991?logo=openai&logoColor=white)](https://platform.openai.com/docs) |
+| requests                          | HTTP client for Airtable and OpenAI calls       | [![Requests](https://img.shields.io/badge/Requests-2.31+-green?logo=python&logoColor=white)](https://requests.readthedocs.io) |
+| python-dotenv                     | Loads secrets from `.env` securely               | [![python-dotenv](https://img.shields.io/badge/python--dotenv-0.21+-yellow?logo=python&logoColor=white)](https://github.com/theskumar/python-dotenv) |
+| argparse                          | CLI argument parsing for `pipeline.py`           | [![argparse](https://img.shields.io/badge/argparse-Python_StdLib-3776AB?logo=python&logoColor=white)](https://docs.python.org/3/library/argparse.html) |
+|     json                          | Compression and serialization of records         | [![json](https://img.shields.io/badge/json-Python_StdLib-3776AB?logo=python&logoColor=white)](https://docs.python.org/3/library/json.html) |
+| time / retry logic               | Rate limiting and exponential backoff            | [![time/retry](https://img.shields.io/badge/time/retry-Python_StdLib-3776AB?logo=python&logoColor=white)](https://docs.python.org/3/library/time.html) |
 ---
 
 ## 🧪 Validation & Testing
@@ -139,7 +139,7 @@ The Mercor Airtable Automation System relies on the following tools and librarie
 | `validate_links.py`        | Checks child tables for broken links         |
 | `test_compression.py`      | Validates JSON structure and field mapping   |
 
----
+
 
 ## 📂 Project Structure Tools
 
@@ -151,9 +151,9 @@ The Mercor Airtable Automation System relies on the following tools and librarie
 | `.env.example`             | Contributor onboarding                      |
 | `README.md`                | Documentation and usage guide                |
 
----
 
-## 🧠 LLM Integration
+
+🧠 LLM Integration
 
 | Component                  | Purpose                                      |
 |----------------------------|----------------------------------------------|
@@ -161,14 +161,14 @@ The Mercor Airtable Automation System relies on the following tools and librarie
 | `utils/prompts.py`         | Stores prompt templates and scoring logic    |
 | `OPENAI_API_KEY`           | Authenticates LLM calls                      |
 
----
 
-## 🛠 CLI Orchestration
+
+🛠 CLI Orchestration
 
 | Script                     | Purpose                                      |
 |----------------------------|----------------------------------------------|
 | `pipeline.py`              | Runs multi-step flow via CLI                 |
 | `argparse`                 | Parses `--id` and `--steps` flags            |
 
----
+
 
